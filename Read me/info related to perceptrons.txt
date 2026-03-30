@@ -1,0 +1,10 @@
+weight & variables
+- (x1 * w1) + (x2 * w2) + wb
+- x1, x2: the values for the two inputs
+- w1, w2: the weights of the two inputs
+- wb: the bias weight
+
+epochs = amount of times function has been told to run through the training examples
+
+verbosity = how much you output like errors, progress results
+- example: 0=no outputs, 1= progress reports, 2+= errors and stuf like that
